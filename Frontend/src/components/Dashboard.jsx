@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 
-const API_URL = "http://localhost:5000/api/students";
+const API_URL = "https://student-management-system-ibi0.onrender.com/api/students";
 
 const emptyForm = {
   name: "",

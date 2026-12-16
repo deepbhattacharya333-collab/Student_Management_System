@@ -1,6 +1,6 @@
 import { useState } from "react";
 
-const API_URL = "http://localhost:5000/api/auth";
+const API_URL = "https://student-management-system-ibi0.onrender.com/api/auth";
 
 function AuthForm({ onLogin }) {
   const [isRegister, setIsRegister] = useState(false);
